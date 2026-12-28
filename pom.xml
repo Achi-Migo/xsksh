@@ -152,7 +152,7 @@
         <dependency>
             <groupId>com.alibaba</groupId>
             <artifactId>fastjson</artifactId>
-            <version>1.2.83</version>
+            <version>1.2.84</version>
         </dependency>
         <dependency>
             <groupId>mysql</groupId>
@@ -164,7 +164,7 @@
         <dependency>
             <groupId>org.apache.ant</groupId>
             <artifactId>ant</artifactId>
-            <version>1.10.9</version>
+            <version>1.10.15</version>
         </dependency>
         <!-- mybatis分页插件 -->
         <dependency>
